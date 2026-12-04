@@ -1,0 +1,5 @@
+name: posting_caption_library
+title: 发帖文案库
+description: 把 TikTok 发帖文案按英文和西班牙语分开存，每条配中文翻译可一键复制；主人想发帖时直接取一条文案时用。
+category: Work and knowledge
+include_in_prompt: false

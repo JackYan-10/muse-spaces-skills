@@ -1,0 +1,5 @@
+name: shop_tracking
+title: 店铺追踪
+description: 每天盯 TikTok 店铺的价格和累计销量，算出今天新增并和昨天对比；主人想每天对比店铺数据时用。
+category: Work and knowledge
+include_in_prompt: false

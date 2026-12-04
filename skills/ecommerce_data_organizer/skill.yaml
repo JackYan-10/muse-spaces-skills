@@ -1,0 +1,5 @@
+name: ecommerce_data_organizer
+title: 电商数据整理
+description: 传电商后台截图自动读数并算出点击率、转化率和客单价，不同产品分开记；主人想整理后台数据时用。
+category: Work and knowledge
+include_in_prompt: false

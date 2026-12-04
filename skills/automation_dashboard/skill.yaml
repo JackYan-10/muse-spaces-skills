@@ -1,0 +1,5 @@
+name: automation_dashboard
+title: 自动化仪表盘
+description: 把每天跑的自动任务收在一个总控台里看，含任务总表、角色工位、倒计时和店铺追踪；主人想总览自己的自动化任务时用。
+category: Work and knowledge
+include_in_prompt: false
